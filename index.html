@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#129 Police Data Analysis — Intermediate</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header>
+<svg width="60" height="60" viewBox="0 0 64 64"><path d="M32 4l20 7v17c0 14-8 25-20 32C20 53 12 42 12 28V11z" fill="none" stroke="#c8a227" stroke-width="3"/><circle cx="32" cy="28" r="9" fill="none" stroke="#fff" stroke-width="3"/><path d="M32 37v9M24 43h16" stroke="#fff" stroke-width="3"/></svg>
+<div><span class="badge">#129 · Intermediate</span><h1>Police Data Analysis</h1><div>Incident patterns, response times and case outcomes — analysed.</div></div>
+</header>
+<main>
+<p class="note"><b>SAMPLE DATA — not real police data.</b> Every incident below was generated in this page for demonstration. Zones are fictional, and no real person, station or case is represented. Do not cite these numbers anywhere.</p>
+<section class="panel"><h2>Filters</h2>
+<div class="filters">
+<label>Incident type <select id="fType"><option value="">All types</option></select></label>
+<label>Zone (fictional) <select id="fZone"><option value="">All zones</option></select></label>
+<label>Status <select id="fStatus"><option value="">All statuses</option><option>Open</option><option>Under Investigation</option><option>Closed</option></select></label>
+<label>Month <select id="fMonth"><option value="">All months</option></select></label>
+</div>
+<div class="stats" id="stats" style="margin-top:18px"></div>
+</section>
+<section class="panel"><h2>Incidents by type (sample)</h2><div id="chartType"></div>
+<h2 style="margin-top:26px">Incidents by month (sample)</h2><div id="chartMonth"></div>
+<h2 style="margin-top:26px">Case status share (sample)</h2><div id="chartStatus"></div></section>
+<section class="panel"><h2>Auto insights (from the sample data)</h2><div id="insights"></div></section>
+<section class="panel"><h2>Records (sample, first 15 shown)</h2><div id="tableWrap"></div></section>
+</main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
